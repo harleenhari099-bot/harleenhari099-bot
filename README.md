@@ -16,7 +16,7 @@ I enjoy working with real-world datasets, identifying meaningful patterns, and p
 - **Analytical Skills:** Data Cleaning, Exploratory Data Analysis, Data Storytelling
 
 ## 📊 Featured Projects
-1. Toronto Auto Theft Analysis | Tableau
+
 ### 1. Toronto Auto Theft Analysis | Tableau
 Analyzed Toronto Police crime data to identify auto theft patterns across different days of the week and hours of the day. Developed interactive dashboards using heat maps, bar charts, filters, and KPIs.
 
