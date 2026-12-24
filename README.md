@@ -30,6 +30,6 @@ I'm interested in opportunities in Data Analytics, Business Intelligence, and Bu
 
 📫 Connect With Me
 
-LinkedIn: Add profile link
+LinkedIn: linkedin.com/in/harleen-padda-4a3728210
 
 Email:harleenhari099@gmail.com
