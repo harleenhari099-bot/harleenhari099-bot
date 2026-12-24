@@ -17,17 +17,12 @@ Analytical Skills: Data Cleaning, Exploratory Data Analysis, Data Storytelling
 
 ## 📊 Featured Projects
 1. Toronto Auto Theft Analysis | Tableau
-
 Analyzed Toronto Police crime data to identify auto theft patterns across different days of the week and hours of the day. Developed interactive dashboards using heat maps, bar charts, filters, and KPIs.
 2. Sales Data Analysis | Python & Pandas
-
 Cleaned and analyzed sales data, handled missing and invalid values, merged datasets, calculated revenue, and created summary tables to generate business insights.
 3. Statistical Analysis | SAS
-
 Applied statistical methods including ANOVA, correlation, and regression to investigate relationships in datasets and interpret statistical findings.
-
 4. Business Intelligence | Power BI
-
 Worked with data modeling, relationships, and interactive visualizations to explore business data and communicate analytical results.
 
 ## 🎯 Career Goal
