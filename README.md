@@ -17,7 +17,7 @@ I enjoy working with real-world datasets, identifying meaningful patterns, and p
 
 ## 📊 Featured Projects
 
-### 1. Toronto Auto Theft Analysis | Tableau
+ ### 1. [Toronto Auto Theft Analysis | Tableau](https://github.com/harleenhari099-bot/Toronto-Auto-Theft-Analysis)
 Analyzed Toronto Police crime data to identify auto theft patterns across different days of the week and hours of the day. Developed interactive dashboards using heat maps, bar charts, filters, and KPIs.
 
 ### 2. Sales Data Analysis | Python & Pandas
