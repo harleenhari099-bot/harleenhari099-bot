@@ -4,18 +4,37 @@
 ### Aspiring Data Analyst | Data Analytics Student
 
 ## 👩‍💻 About Me
-I'm passionate about using data to solve real-world problems and help businesses make informed decisions. I'm developing practical experience in data cleaning, statistical analysis, and data visualization.
+I'm a Data Analytics student at Seneca Polytechnic, and I've completed my first semester of studies.
+Throughout my coursework, I've gained hands-on experience in data cleaning, statistical analysis, data visualization, and interpreting results to support informed decision-making.
+I enjoy working with real-world datasets, identifying meaningful patterns, and presenting findings through clear and engaging dashboards.
 
 ## 🛠️ Technical Skills
-- **Programming:** Python, Pandas
-- **Statistical Analysis:** SAS
-- **Data Visualization:** Tableau, Power BI
-- **Other Tools:** Microsoft Excel
+Programming & Data Analysis: Python, Pandas
+Statistical Analysis: SAS, Hypothesis Testing, ANOVA, Regression
+Data Visualization: Tableau, Power BI
+Other Tools: Microsoft Excel, Jupyter Notebook, GitHub
+Analytical Skills: Data Cleaning, Exploratory Data Analysis, Data Storytelling
 
 ## 📊 Featured Projects
-- **Toronto Auto Theft Analysis:** Exploring crime patterns using Tableau dashboards.
-- **Statistical Analysis using SAS:** Applying statistical techniques to analyze datasets.
-- **Python Data Analysis:** Cleaning, merging, and exploring data with Pandas.
+1. Toronto Auto Theft Analysis | Tableau
+
+Analyzed Toronto Police crime data to identify auto theft patterns across different days of the week and hours of the day. Developed interactive dashboards using heat maps, bar charts, filters, and KPIs.
+2. Sales Data Analysis | Python & Pandas
+
+Cleaned and analyzed sales data, handled missing and invalid values, merged datasets, calculated revenue, and created summary tables to generate business insights.
+3. Statistical Analysis | SAS
+
+Applied statistical methods including ANOVA, correlation, and regression to investigate relationships in datasets and interpret statistical findings.
+
+4. Business Intelligence | Power BI
+
+Worked with data modeling, relationships, and interactive visualizations to explore business data and communicate analytical results.
 
 ## 🎯 Career Goal
-Seeking a Data Analyst co-op opportunity where I can apply my analytical skills, gain industry experience, and contribute to data-driven decision-making.
+I'm interested in opportunities in Data Analytics, Business Intelligence, and Business Analytics where I can apply my technical knowledge, strengthen my analytical skills, and contribute to data-driven decisions.
+
+📫 Connect With Me
+
+LinkedIn: Add profile link
+
+Email:harleenhari099@gmail.com
