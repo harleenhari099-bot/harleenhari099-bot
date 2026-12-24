@@ -9,27 +9,30 @@ Throughout my coursework, I've gained hands-on experience in data cleaning, stat
 I enjoy working with real-world datasets, identifying meaningful patterns, and presenting findings through clear and engaging dashboards.
 
 ## 🛠️ Technical Skills
-Programming & Data Analysis: Python, Pandas
-Statistical Analysis: SAS, Hypothesis Testing, ANOVA, Regression
-Data Visualization: Tableau, Power BI
-Other Tools: Microsoft Excel, Jupyter Notebook, GitHub
-Analytical Skills: Data Cleaning, Exploratory Data Analysis, Data Storytelling
+- **Programming & Data Analysis:** Python, Pandas
+- **Statistical Analysis:** SAS, Hypothesis Testing, ANOVA, Regression
+- **Data Visualization:** Tableau, Power BI
+- **Other Tools:** Microsoft Excel, Jupyter Notebook, GitHub
+- **Analytical Skills:** Data Cleaning, Exploratory Data Analysis, Data Storytelling
 
 ## 📊 Featured Projects
 1. Toronto Auto Theft Analysis | Tableau
+### 1. Toronto Auto Theft Analysis | Tableau
 Analyzed Toronto Police crime data to identify auto theft patterns across different days of the week and hours of the day. Developed interactive dashboards using heat maps, bar charts, filters, and KPIs.
-2. Sales Data Analysis | Python & Pandas
-Cleaned and analyzed sales data, handled missing and invalid values, merged datasets, calculated revenue, and created summary tables to generate business insights.
-3. Statistical Analysis | SAS
-Applied statistical methods including ANOVA, correlation, and regression to investigate relationships in datasets and interpret statistical findings.
-4. Business Intelligence | Power BI
-Worked with data modeling, relationships, and interactive visualizations to explore business data and communicate analytical results.
+
+### 2. Sales Data Analysis | Python & Pandas
+Cleaned and analyzed sales data, handled missing and invalid values, merged datasets, calculated revenue, and created summary tables.
+
+### 3. Statistical Analysis | SAS
+Applied ANOVA, correlation, and regression to investigate relationships in datasets and interpret statistical findings.
+
+### 4. Business Intelligence | Power BI
+Worked with data modeling, relationships, and interactive visualizations to explore business data.
 
 ## 🎯 Career Goal
 I'm interested in opportunities in Data Analytics, Business Intelligence, and Business Analytics where I can apply my technical knowledge, strengthen my analytical skills, and contribute to data-driven decisions.
 
 📫 Connect With Me
 
-LinkedIn: linkedin.com/in/harleen-padda-4a3728210
-
-Email:harleenhari099@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/harleen-padda-4a3728210)
+- [Email](mailto:harleenhari099@gmail.com)
