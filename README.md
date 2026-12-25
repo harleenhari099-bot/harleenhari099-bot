@@ -23,8 +23,8 @@ Analyzed Toronto Police crime data to identify auto theft patterns across differ
 ### 2. Sales Data Analysis | Python & Pandas
 Cleaned and analyzed sales data, handled missing and invalid values, merged datasets, calculated revenue, and created summary tables.
 
-### 3. Statistical Analysis | SAS
-Applied ANOVA, correlation, and regression to investigate relationships in datasets and interpret statistical findings.
+### 3. [Advertising Budget and Sales Analysis | SAS](https://github.com/harleenhari099-bot/Advertising-sales-analysis-sas)
+Analyzed advertising expenditure across television, radio, and newspaper channels using SAS. Applied descriptive statistics, Pearson correlation, simple linear regression, and residual analysis to predict sales and provide data-driven marketing recommendations.
 
 ### 4. Business Intelligence | Power BI
 Worked with data modeling, relationships, and interactive visualizations to explore business data.
