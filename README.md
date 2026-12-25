@@ -9,9 +9,10 @@ Throughout my coursework, I've gained hands-on experience in data cleaning, stat
 I enjoy working with real-world datasets, identifying meaningful patterns, and presenting findings through clear and engaging dashboards.
 
 ## 🛠️ Technical Skills
-- **Programming & Data Analysis:** Python, Pandas
-- **Statistical Analysis:** SAS, Hypothesis Testing, ANOVA, Regression
+- **Programming & Data Analysis:** Python, Pandas, SQL
+- **Statistical Analysis:** SAS, Hypothesis Testing, ANOVA, Correlation, Regression
 - **Data Visualization:** Tableau, Power BI
+- **Business Intelligence:** DAX, Power Query, Data Modeling, Interactive Dashboards
 - **Other Tools:** Microsoft Excel, Jupyter Notebook, GitHub
 - **Analytical Skills:** Data Cleaning, Exploratory Data Analysis, Data Storytelling
 
