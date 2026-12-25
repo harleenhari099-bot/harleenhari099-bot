@@ -20,8 +20,8 @@ I enjoy working with real-world datasets, identifying meaningful patterns, and p
  ### 1. [Toronto Auto Theft Analysis | Tableau](https://github.com/harleenhari099-bot/Toronto-Auto-Theft-Analysis)
 Analyzed Toronto Police crime data to identify auto theft patterns across different days of the week and hours of the day. Developed interactive dashboards using heat maps, bar charts, filters, and KPIs.
 
-### 2. Sales Data Analysis | Python & Pandas
-Cleaned and analyzed sales data, handled missing and invalid values, merged datasets, calculated revenue, and created summary tables.
+### 2. [Retail Sales and Inventory Analysis | Python & Pandas](https://github.com/harleenhari099-bot/Retail-Sales-Inventory-Analysis)
+Analyzed retail sales across four branches using Python and Pandas. Performed data cleaning, data integration, revenue analysis, descriptive statistics, data visualization, and rule-based inventory restocking analysis to support business decisions.
 
 ### 3. [Advertising Budget and Sales Analysis | SAS](https://github.com/harleenhari099-bot/Advertising-sales-analysis-sas)
 Analyzed advertising expenditure across television, radio, and newspaper channels using SAS. Applied descriptive statistics, Pearson correlation, simple linear regression, and residual analysis to predict sales and provide data-driven marketing recommendations.
