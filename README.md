@@ -26,8 +26,8 @@ Analyzed retail sales across four branches using Python and Pandas. Performed da
 ### 3. [Advertising Budget and Sales Analysis | SAS](https://github.com/harleenhari099-bot/Advertising-sales-analysis-sas)
 Analyzed advertising expenditure across television, radio, and newspaper channels using SAS. Applied descriptive statistics, Pearson correlation, simple linear regression, and residual analysis to predict sales and provide data-driven marketing recommendations.
 
-### 4. Business Intelligence | Power BI
-Worked with data modeling, relationships, and interactive visualizations to explore business data.
+### 4. [Retail Sales Performance Dashboard | Power BI](https://github.com/harleenhari099-bot/Retail-Sales-Performance-PowerBI)
+Developed an interactive Power BI dashboard to analyze retail sales, branch performance, product categories, and customer returns. Applied DAX measures, data modeling, conditional formatting, and interactive slicers to communicate business insights and support data-driven decisions.
 
 ## 🎯 Career Goal
 I'm interested in opportunities in Data Analytics, Business Intelligence, and Business Analytics where I can apply my technical knowledge, strengthen my analytical skills, and contribute to data-driven decisions.
